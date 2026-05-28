@@ -1,0 +1,6 @@
+{
+  "name": "쥬지쑤욱 도장 소개 페이지",
+  "description": "은밀하고 과감한 성인 전용 노기 주짓수 체육관의 소개 및 캐릭터 정보 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
